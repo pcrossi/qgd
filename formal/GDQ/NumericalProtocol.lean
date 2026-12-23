@@ -6,7 +6,7 @@ namespace GDQ
 /-!
 # Protocolo numérico e experimental
 
-Este módulo formaliza somente a contabilidade lógica do Capítulo 27 e algumas
+Este módulo formaliza somente a contabilidade lógica do Capítulo 98 e algumas
 identidades elementares de erro. Ele não transforma um solver, um benchmark ou
 uma comparação fenomenológica em teorema físico da GDQ.
 -/

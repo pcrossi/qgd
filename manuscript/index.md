@@ -35,9 +35,9 @@ For the presentation, scientific status, and reading instructions of the project
 - [[23_simple_applications/index|23. Simple applications and reduction tests]]
 - [[24_nuclear_phenomenology/index|24. Nuclear phenomenology, scattering, and neutrinos]]
 - [[25_astrophysics_cosmology/index|25. Astrophysical and cosmological phenomenology]]
-- [[26_logical_status/index|26. Logical status of the theory]]
-- [[27_numeric_experimental_program/index|27. Numerical and experimental program]]
-- [[28_technical_faq/index|28. Technical FAQ and recurrent objections]]
+- [[97_logical_status/index|97. Logical status of the theory]]
+- [[98_numeric_experimental_program/index|98. Numerical and experimental program]]
+- [[99_technical_faq/index|99. Technical FAQ and recurrent objections]]
 
 ## References
 

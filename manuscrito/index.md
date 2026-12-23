@@ -36,9 +36,9 @@ projeto, consulte o [[README|README do manuscrito]].
 - [[23_simple_applications/index|23. Aplicações simples e testes de redução]]
 - [[24_nuclear_phenomenology/index|24. Fenomenologia nuclear, espalhamento e neutrinos]]
 - [[25_astrophysics_cosmology/index|25. Fenomenologia astrofísica e cosmológica]]
-- [[26_logical_status/index|26. Estado lógico da teoria]]
-- [[27_numeric_experimental_program/index|27. Programa numérico e experimental]]
-- [[28_technical_faq/index|28. FAQ técnica e objeções recorrentes]]
+- [[97_logical_status/index|97. Estado lógico da teoria]]
+- [[98_numeric_experimental_program/index|98. Programa numérico e experimental]]
+- [[99_technical_faq/index|99. FAQ técnica e objeções recorrentes]]
 
 ## Referências
 

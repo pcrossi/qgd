@@ -4,7 +4,7 @@ title: "Checklist operacional — Capítulo 3"
 
 # Checklist operacional — Capítulo 3
 
-Este checklist segue o protocolo metodológico do Capítulo 27.
+Este checklist segue o protocolo metodológico do Capítulo 98.
 
 O capítulo deve resolver o paradoxo de Wick no sentido estrutural da GDQ:
 separar a rotação de Wick como técnica analítica da definição causal própria da

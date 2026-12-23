@@ -4,7 +4,7 @@ title: "Checklist operacional — Capítulo 4"
 
 # Checklist operacional — Capítulo 4
 
-Este checklist segue o protocolo metodológico do Capítulo 27.
+Este checklist segue o protocolo metodológico do Capítulo 98.
 
 O capítulo deve fixar a ação oficial da GDQ, seu domínio variacional, o papel
 da medida, a Hessiana física e o significado de loops sem substituir a teoria

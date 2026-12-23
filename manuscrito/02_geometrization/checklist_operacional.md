@@ -4,7 +4,7 @@ title: "Checklist operacional — Capítulo 2"
 
 # Checklist operacional — Capítulo 2
 
-Este checklist segue o protocolo metodológico do Capítulo 27.
+Este checklist segue o protocolo metodológico do Capítulo 98.
 
 O objetivo é garantir que a geometrização da matéria seja apresentada como
 construção positiva da GDQ, sem importar silenciosamente Perelman, Kähler

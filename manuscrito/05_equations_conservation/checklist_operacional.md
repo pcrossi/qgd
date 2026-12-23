@@ -4,7 +4,7 @@ title: "Checklist operacional — Capítulo 5"
 
 # Checklist operacional — Capítulo 5
 
-Este checklist segue o protocolo metodológico do Capítulo 27.
+Este checklist segue o protocolo metodológico do Capítulo 98.
 
 O capítulo deve ser pedagógico: abrir a primeira variação da ação oficial e
 mostrar quais equações seguem diretamente dela, sem transformar a GDQ em

@@ -4,7 +4,7 @@ title: "Checklist operacional — Capítulo 1"
 
 # Checklist operacional — Capítulo 1
 
-Este checklist segue o protocolo metodológico do Capítulo 27, sem reabrir a
+Este checklist segue o protocolo metodológico do Capítulo 98, sem reabrir a
 teoria e sem antecipar resultados dos capítulos posteriores.
 
 ## 1. Objetivo do capítulo

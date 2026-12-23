@@ -48,9 +48,9 @@ necessária para que as provas e cálculos possam ser examinados.
 | `23_simple_applications` | sim | sim | não | 7 | 0 |
 | `24_nuclear_phenomenology` | sim | sim | não | 8 | 0 |
 | `25_astrophysics_cosmology` | sim | sim | não | 8 | 0 |
-| `26_logical_status` | sim | sim | não | 2 | 0 |
-| `27_numeric_experimental_program` | sim | sim | não | 6 | 0 |
-| `28_technical_faq` | sim | sim | não | 4 | 0 |
+| `97_logical_status` | sim | sim | não | 2 | 0 |
+| `98_numeric_experimental_program` | sim | sim | não | 6 | 0 |
+| `99_technical_faq` | sim | sim | não | 4 | 0 |
 
 ## Falhas objetivas
 
@@ -77,9 +77,9 @@ Os seguintes capítulos ainda não chamam uma entrada bibliográfica da pasta `r
 - `23_simple_applications`
 - `24_nuclear_phenomenology`
 - `25_astrophysics_cosmology`
-- `26_logical_status`
-- `27_numeric_experimental_program`
-- `28_technical_faq`
+- `97_logical_status`
+- `98_numeric_experimental_program`
+- `99_technical_faq`
 
 Isso não invalida suas derivações internas, mas impede considerar concluída a edição citável.
 

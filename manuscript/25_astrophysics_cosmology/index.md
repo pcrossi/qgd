@@ -34,4 +34,4 @@ Chapter 20 established the conceptual bridge between Einstein's Universe, global
 
 - [[scripts/README]]
 
-[[../24_nuclear_phenomenology/index|← Previous chapter]] | [[../index|Manuscript]] | [[../26_logical_status/index|Next chapter →]]
+[[../24_nuclear_phenomenology/index|← Previous chapter]] | [[../index|Manuscript]] | [[../97_logical_status/index|Next chapter →]]

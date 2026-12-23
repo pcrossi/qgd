@@ -71,7 +71,7 @@ The directory is structured as an Obsidian vault compatible with Quartz:
 - `08_hilbert_quantization_uncertainty/` to `13_holonomies_ab_sagnac/`: quantum reconstruction, measure, spin, transport, and holonomies;
 - `14_geometric_particle_taxonomy/` to `21_cp_hopf_monopoles/`: taxonomy, masses, effective fields, confinement, electroweak, gravitation, and topology;
 - `22_hydrogen_atom/` to `25_astrophysics_cosmology/`: atomic, nuclear, astrophysical, and cosmological applications;
-- `26_logical_status/` to `28_technical_faq/`: logical status, numerical protocol, and technical FAQ;
+- `97_logical_status/` to `99_technical_faq/`: logical status, numerical protocol, and technical FAQ;
 - `ref/`: bibliographical sources, full OCR, and OCR per page;
 - `notes/`: pedagogical notes intended to explain mathematical language;
 - `scripts/`: transversal editorial checkers;

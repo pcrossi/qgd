@@ -47,9 +47,9 @@ This audit does not certify the physics. It verifies the editorial integrity nec
 | `23_simple_applications` | yes | yes | no | 7 | 0 |
 | `24_nuclear_phenomenology` | yes | yes | no | 8 | 0 |
 | `25_astrophysics_cosmology` | yes | yes | no | 8 | 0 |
-| `26_logical_status` | yes | yes | no | 2 | 0 |
-| `27_numeric_experimental_program` | yes | yes | no | 6 | 0 |
-| `28_technical_faq` | yes | yes | no | 4 | 0 |
+| `97_logical_status` | yes | yes | no | 2 | 0 |
+| `98_numeric_experimental_program` | yes | yes | no | 6 | 0 |
+| `99_technical_faq` | yes | yes | no | 4 | 0 |
 
 ## Objective failures
 
@@ -76,9 +76,9 @@ The following chapters do not yet call a bibliographical entry from the `ref/` f
 - `23_simple_applications`
 - `24_nuclear_phenomenology`
 - `25_astrophysics_cosmology`
-- `26_logical_status`
-- `27_numeric_experimental_program`
-- `28_technical_faq`
+- `97_logical_status`
+- `98_numeric_experimental_program`
+- `99_technical_faq`
 
 This does not invalidate their internal derivations, but it prevents the citable edition from being considered complete.
 

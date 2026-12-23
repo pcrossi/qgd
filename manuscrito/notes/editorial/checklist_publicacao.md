@@ -29,7 +29,7 @@ title: "Checklist editorial para publicação"
 
 ## Pendente para edição citável
 
-- [ ] completar as fichas bibliográficas dos capítulos 4–16 e 18–28;
+- [ ] completar as fichas bibliográficas dos capítulos 4–16 e 18–25 e 97–99;
 - [ ] inserir chamadas próximas às afirmações históricas, matemáticas e
   experimentais correspondentes;
 - [ ] registrar versão, data e incerteza das referências metrológicas;

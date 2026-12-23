@@ -4,7 +4,7 @@ title: "Operational checklist — Chapter 1"
 
 # Operational checklist — Chapter 1
 
-This checklist follows the methodological protocol of Chapter 27, without reopening the theory and without anticipating results of subsequent chapters.
+This checklist follows the methodological protocol of Chapter 98, without reopening the theory and without anticipating results of subsequent chapters.
 
 ## 1. Goal of the chapter
 

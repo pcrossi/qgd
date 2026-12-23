@@ -7,7 +7,7 @@ namespace GDQ
 # Estado lógico da GDQ
 
 Este módulo não acrescenta física. Ele torna verificável a taxonomia usada no
-Capítulo 26 e a cadeia mínima exigida para uma afirmação preditiva forte.
+Capítulo 97 e a cadeia mínima exigida para uma afirmação preditiva forte.
 -/
 
 /-- Classes editoriais e científicas mutuamente distintas. -/

@@ -6,7 +6,7 @@ namespace GDQ
 /-!
 # FAQ técnica
 
-O módulo certifica distinções lógicas usadas no Capítulo 28. Ele não introduz
+O módulo certifica distinções lógicas usadas no Capítulo 99. Ele não introduz
 uma nova dinâmica física nem transforma respostas editoriais em teoremas da
 ação oficial.
 -/

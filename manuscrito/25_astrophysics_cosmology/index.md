@@ -48,4 +48,4 @@ torsionais conjugados.
 - [[checklist_operacional]]
 - [Módulo Lean canônico](../../formal/GDQ/AstrophysicsCosmology.lean)
 
-[[../24_nuclear_phenomenology/index|← Previous chapter]] | [[../index|Manuscrito]] | [[../26_logical_status/index|Next chapter →]]
+[[../24_nuclear_phenomenology/index|← Previous chapter]] | [[../index|Manuscrito]] | [[../97_logical_status/index|Next chapter →]]

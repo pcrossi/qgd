@@ -29,7 +29,7 @@ title: "Editorial checklist for publication"
 
 ## Pending for citable edition
 
-- [ ] complete the bibliographical records for chapters 4–16 and 18–28;
+- [ ] complete the bibliographical records for chapters 4–16 and 18–25 and 97–99;
 - [ ] insert citations near corresponding historical, mathematical, and experimental statements;
 - [ ] record version, date, and uncertainty of metrological references;
 - [ ] confirm licenses and exclusion of PDFs/OCRs from publication;

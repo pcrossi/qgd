@@ -4,7 +4,7 @@ title: "Operational checklist — Chapter 5"
 
 # Operational checklist — Chapter 5
 
-This checklist follows the methodological protocol of Chapter 27.
+This checklist follows the methodological protocol of Chapter 98.
 
 The chapter must be pedagogical: open the first variation of the official action and show which equations follow directly from it, without turning QGD into ordinary quantum mechanics.
 

@@ -113,7 +113,7 @@ O diretório é estruturado como um cofre do Obsidian compatível com Quartz:
   massas, campos efetivos, confinamento, eletrofraco, gravitação e topologia;
 - `22_hydrogen_atom/` a `25_astrophysics_cosmology/`: aplicações atômicas,
   nucleares, astrofísicas e cosmológicas;
-- `26_logical_status/` a `28_technical_faq/`: estado lógico, protocolo
+- `97_logical_status/` a `99_technical_faq/`: estado lógico, protocolo
   numérico e FAQ técnica;
 - `ref/`: fontes bibliográficas, OCR integral e OCR por página;
 - `notes/`: notas pedagógicas destinadas a explicar a linguagem matemática;
