@@ -4,6 +4,8 @@ title: "Alpha como média de Einstein"
 
 # Alpha como média de Einstein
 
+Esta nota trata da aproximação geométrica. A [leitura coletiva de quarto grau](../../alpha/index.md) testa essa aproximação sem inserir o volume da câmara na integral de correlação.
+
 Esta nota registra a dedução autocontida da normalização geométrica de
 $\alpha$ usada no Capítulo 16. Ela substitui a necessidade de consultar
 arquivos históricos externos ao manuscrito.

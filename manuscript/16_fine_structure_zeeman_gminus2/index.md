@@ -53,7 +53,9 @@ $$
 - [[16.8 - Relation to the leptonic hierarchy]]
 - [[16.9 - Comparison, limits and metrological program]]
 
-## Notes called
+## Technical notes
+
+- [Fine structure: from similarity to collective response, calculations and checks](alpha/index.md)
 
 - [[notes/electromagnetism/einstein_mean_alpha|Alpha as Einstein mean]]
 - [[notes/electromagnetism/zeeman_noether_isotropy|Zeeman by Noether and isotropy]]
@@ -72,7 +74,8 @@ $$
 
 | Block | Status | Observation |
 |---|---|---|
-| $\alpha$ | conditionally closed | Einstein isotropic mean and global-local bridge |
+| $\alpha_{\rm geom}$ | conditional result | isotropy, determinant identification and channel transport |
+| $\alpha_{(4)}$ | conditional effective reduction | pair sector selected after comparison; omitted degrees checked through eight |
 | Zeeman | structurally closed | external source, Noether and isotropy |
 | $g=2$ | structurally closed | conserved circulation |
 | $\alpha/(2\pi)$ | closed as leading term | norm of the harmonic 1-form |

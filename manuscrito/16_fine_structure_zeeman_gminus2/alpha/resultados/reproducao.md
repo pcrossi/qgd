@@ -1,0 +1,32 @@
+# Saída da execução isolada
+
+Python com NumPy 2.2.4 e SciPy 1.17.1, uma thread OpenBLAS. EP das réplicas em C, sem erro comum da quadratura. As quatro colunas de V são as ordens 10, 20, 30 e 40. ΔV é relativo à referência determinística.
+
+```text
+Órbita, estabilizador do relógio: 1920 192
+Erro máximo da covariância: 4.440892098500626e-16 soma dos determinantes: 0.008544921875000002
+Fator dos dez pares: 35/4096
+Coeficiente por par na soma simetrizada: 7/8192
+Polinômios condicionados: 17 pontos racionais verificados.
+Cauda da série: 2.6335383453306963e-13
+Gauss 48 2 V: 0.15928894341263 0.15935468433752 0.15935472337409 0.15935472339855
+Gauss 80 3 V: 0.15928894351524 0.15935468482361 0.15935472364368 0.15935472366995
+Gauss 112 3 V: 0.15928894351524 0.15935468482360 0.15935472364367 0.15935472366993
+Independente: C=0.631816895705 inverso=137.042645243
+Sobol 13
+Controle independente: ΔV=-7.50695663435e-06 C=0.631809454592 EP=9.3e-06 inverso=137.044259258
+Paridade par: ΔV=3.08390167978e-05 C=0.631847461473 EP=1.59e-08 inverso=137.036015774
+Grau quatro dos pares: ΔV=3.09383915285e-05 C=0.631847559960 EP=1.64e-08 inverso=137.035994414
+Pares até 8: ΔV=4.27949919168e-05 C=0.631859310319 EP=7.32e-07 inverso=137.033446026
+Todos até 6: ΔV=4.27792527654e-05 C=0.631859294721 EP=8.3e-07 inverso=137.033449409
+Todos até 8: ΔV=4.27736491204e-05 C=0.631859289168 EP=8.3e-07 inverso=137.033450614
+Grau quatro sem simetrizar o estimador: ΔV=3.10413357834e-05 C=0.631847661984 EP=7.69e-08 inverso=137.035972286
+Sobol 16
+Controle independente: ΔV=2.31443057368e-06 C=0.631819189782 EP=1.67e-06 inverso=137.042147654
+Paridade par: ΔV=3.08314047719e-05 C=0.631847453929 EP=3.29e-09 inverso=137.036017410
+Grau quatro dos pares: ΔV=3.09408402744e-05 C=0.631847562387 EP=4.35e-09 inverso=137.035993887
+Pares até 8: ΔV=4.37980062498e-05 C=0.631860304316 EP=2.1e-07 inverso=137.033230455
+Todos até 6: ΔV=4.37912429817e-05 C=0.631860297613 EP=2.11e-07 inverso=137.033231909
+Todos até 8: ΔV=4.37843859184e-05 C=0.631860290818 EP=2.11e-07 inverso=137.033233383
+Grau quatro sem simetrizar o estimador: ΔV=3.09423760562e-05 C=0.631847563909 EP=1.41e-08 inverso=137.035993557
+```

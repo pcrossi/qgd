@@ -63,6 +63,8 @@ $$
 
 ## Notas chamadas
 
+- [Estrutura fina: da similitude à resposta coletiva, cálculos e controles](alpha/index.md)
+
 - [[notes/electromagnetism/alpha_media_einstein|Alpha como média de Einstein]]
 - [[notes/electromagnetism/zeeman_noether_isotropia|Zeeman por Noether e isotropia]]
 - [[notes/electromagnetism/acoplamento_1forma_2forma_zeeman|Acoplamento por 1-forma e 2-forma]]
@@ -81,7 +83,8 @@ $$
 
 | Bloco | Status | Observação |
 |---|---|---|
-| $\alpha$ | fechado condicionalmente | média isotrópica de Einstein e ponte global--local |
+| $\alpha_{\rm geom}$ | fechado condicionalmente | isotropia, identificação determinantal e transporte |
+| $\alpha_{(4)}$ | redução efetiva condicional | seleção dos pares após comparação; graus omitidos testados até oito |
 | Zeeman | fechado estruturalmente | fonte externa, Noether e isotropia |
 | $g=2$ | teorema condicional no setor mínimo | circulação conservada e mapa magnético $\gamma_0=q/(mc)$ |
 | $\alpha/(2\pi)$ | fechado no canal líder reduzido | norma harmônica exata e identificação do canal transversal primitivo |

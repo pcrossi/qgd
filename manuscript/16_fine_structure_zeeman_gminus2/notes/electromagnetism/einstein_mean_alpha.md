@@ -4,6 +4,8 @@ title: "Alpha as Einstein mean"
 
 # Alpha as Einstein mean
 
+This note covers the geometric approximation. The [collective fourth-degree readout](../../alpha/index.md) tests it without inserting the chamber volume into the correlation integral.
+
 This note records the self-contained derivation of the geometric normalization of $\alpha$ used in Chapter 16. It replaces the need to consult historical external files outside the manuscript.
 
 ## 1. Statement

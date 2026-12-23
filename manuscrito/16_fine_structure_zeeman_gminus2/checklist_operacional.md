@@ -30,7 +30,8 @@ $$
 
 | Bloco | Status | Observação |
 |---|---|---|
-| $\alpha$ | fechado condicionalmente | média de Einstein e ponte global--local |
+| $\alpha_{\rm geom}$ | fechado condicionalmente | isotropia, identificação determinantal e transporte |
+| $\alpha_{(4)}$ | redução efetiva condicional | seleção dos pares após comparação; graus omitidos testados até oito |
 | Zeeman | fechado estruturalmente | Noether, isotropia e fonte externa |
 | $g=2$ | teorema condicional no setor mínimo | Noether conserva a circulação; o mapa mínimo fixa $\gamma_0=q/(mc)$ |
 | $\alpha/(2\pi)$ | fechado no canal líder reduzido | norma harmônica exata; identificação modal declarada |

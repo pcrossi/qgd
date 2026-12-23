@@ -28,7 +28,8 @@ $$
 
 | Block | Status | Observation |
 |---|---|---|
-| $\alpha$ | conditionally closed | Einstein mean and global-local bridge |
+| $\alpha_{\rm geom}$ | conditional result | isotropy, determinant identification and channel transport |
+| $\alpha_{(4)}$ | conditional effective reduction | pair sector selected after comparison; omitted degrees checked through eight |
 | Zeeman | structurally closed | Noether, isotropy and external source |
 | $g=2$ | structurally closed | circulation and magnetic normalization |
 | $\alpha/(2\pi)$ | closed as leading term | norm of the harmonic 1-form |
