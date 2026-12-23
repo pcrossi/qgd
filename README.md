@@ -1,6 +1,12 @@
 # GDQ / QGD — antigas notas, duas IAs e uma experiência
 
-**[Português](#português) · [English](#english)**
+**[Ler em português](manuscrito/index.md) · [Read in English](manuscript/index.md)**
+
+**PT** — O manuscrito reúne notas em Markdown interligadas no [Obsidian](https://obsidian.md/). Para navegar pelos links internos, baixe e descompacte o repositório ou clone-o. No Obsidian, abra a pasta `manuscrito/` como cofre e comece por `index.md`.
+
+**EN** — The manuscript is a collection of linked Markdown notes for [Obsidian](https://obsidian.md/). To follow the internal links, download and unzip the repository or clone it. In Obsidian, open the `manuscript/` folder as a vault and start with `index.md`. The English translation is in progress.
+
+[Sobre o projeto](#português) · [About the project](#english)
 
 ## Português
 
@@ -134,7 +140,7 @@ The repository has three main parts:
   check precisely what was actually proved and which assumptions were used.
 
 The best place to begin is the
-[`Portuguese manuscript index`](manuscrito/index.md). The formalized proofs
+[`English manuscript index`](manuscript/index.md). The formalized proofs
 are organized in [`formal/index.md`](formal/index.md).
 
 ### How to read it
